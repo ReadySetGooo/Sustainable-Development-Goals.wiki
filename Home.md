@@ -1,7 +1,7 @@
 # Welcome to Sus.Dev., the Sustianable-Development-Goals wiki! It's going to be a while before I edit all the good info in- if you'd like to check out the original project, click on this link!
 https://drive.google.com/drive/u/1/folders/1xn5g7EObUeLrZwdwxQR8boAVGRxdXvUG 
 
-## ABOUT
+# ABOUT
 
 
 This platform serves as a place to learn, discuss, and plan around implementing solutions to the UN Sustainable Development Goals so they can be achieved by 2030.
@@ -20,7 +20,7 @@ Add solutions to goals on the documents. If there are any goals missing, please 
 These solutions are hypothetical. This is a rough draft- add whatever you think could help even if you are not sure- whether it is helpful will be determined later. 
 
 
-## PURPOSE
+# PURPOSE
 
 
 The problem.
@@ -54,7 +54,7 @@ You can read more about this here: https://radpride.wixsite.com/start-posting/po
 
 
 
-## VALUES
+# VALUES
 
 
 Citizen Empowerment.
