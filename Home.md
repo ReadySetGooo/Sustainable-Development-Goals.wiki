@@ -1,7 +1,7 @@
-Welcome to Sus.Dev., the Sustianable-Development-Goals wiki! It's going to be a while before I edit all the good info in- if you'd like to check out the original project, click on this link!
+# Welcome to Sus.Dev., the Sustianable-Development-Goals wiki! It's going to be a while before I edit all the good info in- if you'd like to check out the original project, click on this link!
 https://drive.google.com/drive/u/1/folders/1xn5g7EObUeLrZwdwxQR8boAVGRxdXvUG 
 
-ABOUT
+## ABOUT
 
 
 This platform serves as a place to learn, discuss, and plan around implementing solutions to the UN Sustainable Development Goals so they can be achieved by 2030.
@@ -20,26 +20,7 @@ Add solutions to goals on the documents. If there are any goals missing, please 
 These solutions are hypothetical. This is a rough draft- add whatever you think could help even if you are not sure- whether it is helpful will be determined later. 
 
 
-INPUT 
-
-
-If you would like to contribute, here are the options to share: 
-
-(Right now I will not be getting the submissions. If you would like to share, please do so as a comment on one of my LinkedIn articles. If this changes, I will let you know.)
-
-Use this google form: https://docs.google.com/forms/d/e/1FAIpQLSec4PVGWf5OZVh6svGSigD5mmX0QRC3p16s4nI3MVilMHD-Kw/viewform?usp=sf_link 
-
-Send me an email at [officialsandcounting@gmail.com](mailto:officialsandcounting@gmail.com) 
-
-
-
-If you have a suggestion or concern about a page or information on a document, please state the name of the document and location on the page (page number or sub-goal number)
-
-
-The information currently presented in the folder is not necessarily accurate. This is supposed to be a collaborative project, and my viewpoint is not always correct. Achieving these goals by 2030 is incredibly radical- when in doubt lean left. 
-
-
-PURPOSE
+## PURPOSE
 
 
 The problem.
@@ -73,7 +54,7 @@ You can read more about this here: https://radpride.wixsite.com/start-posting/po
 
 
 
-VALUES
+## VALUES
 
 
 Citizen Empowerment.
@@ -91,7 +72,7 @@ Solution-Oriented.
 Focus is on what works, what could work instead, and frames of mind for things to work differently.
 
 
-FOLDER MENU
+## FOLDER MENU
 
 
 Rules
