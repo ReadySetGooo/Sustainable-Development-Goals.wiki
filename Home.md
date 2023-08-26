@@ -97,11 +97,13 @@ Strategy for this group
 These are long term strategies and goals the group could work on.
 
 
-Folder To-Do List 
+# RULES
+... and guidelines. 
 
-This is a list of changes that will be made to the folder. 
+Follow Githubs community guideline/terms of service.
 
+Human rights come first. 
 
-Information Needing Categorization 
+This is a solution-oritented project. 
 
-These are resources that have not yet been organized.
+# INDEX
