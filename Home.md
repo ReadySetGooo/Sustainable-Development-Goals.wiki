@@ -1550,6 +1550,10 @@ By 2030, build on existing initiatives to develop measurements of progress on su
 
 # FORMATTING
 
+For the purpose of correct ordering, each goal, target, and indicator has it's own page. If the page has no content or very little content, the name will only be the number. Once there is a page or more worth of content, the title will be the number and a word or phrase summary of that number. 
+
+For each page, international information goes at the top. There will be a seperate set of information per country. Countries will be organized by population. The ordering is a generic guide, don't worry about changing the order if populations have slight chnages. Here is a list of countries by population: https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population 
+
 Format Category 1 is currently prioritized. 
 
 
