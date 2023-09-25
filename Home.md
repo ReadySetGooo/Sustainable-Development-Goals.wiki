@@ -2048,6 +2048,82 @@ concepts.
 15. Don't erode the goal of goodness.
 
 
+# STRATEGY FOR THIS GROUP
+
+Short-Term Checklist: 
+
+
+Make it pretty; adjust the words an spacing of copy and pasted material 
+
+As you go, add action items you know a lot about
+
+Go through the source outlets, find solutions to add, write short summaries of them and add to the goals
+
+Fact-check everything
+
+Correctly organize information so people who are seeing info for the first time know exactly what to do to help, and organize information by how accessible it is. 
+
+
+Long-Term Plan:
+
+
+Advertise on social media 
+
+Invite experts and organizations 
+
+Personalize goal information per area. 
+
+Add to the site map, and link relevant goals and solutions to each other
+
+Gamify solutions to motivate citizen participation. See gamification ideas below.
+
+Collect all resources, and create a resource list that is easy to navigate, using the effective resource list criteria. https://radpride.wixsite.com/start-posting/post/effective-resource-list-criteria 
+
+
+
+
+
+Paradigm:
+
+
+Overall, look at this like a puzzle, there's probably already somebody who developed a solution and it's a matter of putting the pieces together.
+
+ 
+
+
+Gamification! 
+
+
+The revolution must be irresistible! A great way to get these goals met would be with a video game. Here’s the plan:
+
+
+With the list of things a “lay-person” can do to help, people can get points for completing items. There will also be temporary tasks people can get points for like signing petitions or making public comments. 
+
+
+There will be projects people can do and take photos of, which will be placed on a leaderboard for people to compete for the highest spot. There will be different categories people can go for, since the “best” looks different depending on context, and having more chances to win will increase competitiveness.  
+
+
+There will also be an activist list. People will be able to complete points for activist lists for up to three of the 17 goals. No more than that because caring for more than 3 topics can impact mental health. They can change which 3 of the 17 goals they work towards. 
+
+
+The website and game is free and accessible to everyone, with a suggested donation. If they pay a certain amount, they get to access the game in the format of a world they can either view on screen or in virtual reality. The world is how Earth would look if the sustainable development goals were achieved. 
+
+
+There will be avatars with add-on features. Some features can be bought- the money gained will be donated to organizations making progress. 
+
+
+There will be a forum, where people can create their own forum groups. 
+
+
+Avatars and games will be personalized to what paths people take. Examples of organizers include educators, healers, policy organizers, community organizers, resource gatherers, facilitators, strategists, etc. 
+
+
+If people experience do-gooder derogation or antisocial punishment, they will get a special badge, like the purple heart, but something different because the military doesn’t vibe. 
+
+
+As a minimum viable product, there could be a Habitica group. (The website was down last time I checked, unsure if it’s a recurring issue.) (Update: It is a recurring issue and users are leaving the platform. Could not find a comparable alternative that has both gamification and public groups.)
+
+
 
 
 
