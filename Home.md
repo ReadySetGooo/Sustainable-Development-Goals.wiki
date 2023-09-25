@@ -1547,3 +1547,285 @@ By 2020, enhance capacity-building support to developing countries, including fo
 17.19
 
 By 2030, build on existing initiatives to develop measurements of progress on sustainable development that complement gross domestic product, and support statistical capacity-building in developing countries
+
+# Formatting 
+
+Format Category 1 is currently prioritized. 
+
+
+Resources must be placed under its corresponding goal. Resources for all goals are listed at the top. 
+
+If information belongs to multiple goals because goals are the same, list the other relevant goals numbers below the sub goal
+
+
+Potential Strategy for Information Categorization:
+
+If one issue belongs to multiple groups, edit all of it in one place, then put a mini table of contents in the other goals it relates to, so people know where to look, where to edit, and what issues are important for a specific goal. 
+
+
+
+Format Category 1
+
+
+The purpose of the solution information categories is for members of the public, professionals, and political leaders to learn the issues quickly without needing extensive experience. Information is personalized to specific areas. Because this project is focused on solutions that are ahead of the times, feel free to include terms or concepts you have developed on your own even if it has not yet been integrated into a broader academic or professional language. If you do so, please include a link with the description.
+
+
+If you have expertise to share, please make a comment with the following: (this here below is close to how the completed list will look. If you don’t understand something that’s okay, just leave it at the top and it will be reorganized later)
+
+
+Country: 
+
+
+Current Knowledge (with sources):
+
+Who’s preventing progress: People, Industries, and Organizations
+
+Stocks
+
+Flows
+
+Systems
+
+Current numbers 
+
+Current buffers 
+
+Current stock-and-flow structures 
+
+Current delays 
+
+Current information flows 
+
+Current feedback loops 
+
+Current system traps 
+
+Current rules
+
+Current goals 
+
+Current paradigms 
+
+Vocabulary (not already covered)
+
+Concepts (not already covered) 
+
+
+Potential Organizations (These are people that could collaborate in the future after vetting)
+
+Potential Source Outlets (Organizations that regularly make or show content on a specific issue, as well as large directories that do not regularly post.)
+
+Tiktok/Youtube Channels: 
+
+Subreddits: 
+
+Resources (things anyone can access, no requirements)
+
+Lay-Person Tasks (things people can do to help without caring, learning, or participating)
+
+Groundhog Day Tasks (the most you can do to help)
+
+Action Tasks (for people who want to solve an issue or become an activist) 
+
+Feeling Rebellious Tasks (things that would help but are controversial)
+
+
+Potential Solutions Labels (add type of solution in front, ex. Educational campaign for)
+
+Individual-Level
+
+Project-Level
+
+Government-Level (This category includes massive projects)
+
+To-Do List item (This is something to add to the list in the future)
+
+
+Solutions, in order of importance:
+
+Transcending Paradigms 
+
+Paradigms 
+
+Goals 
+
+Self organization 
+
+Rules 
+
+Information Flows 
+
+Reinforcing feedback loops 
+
+Balancing feedback loops 
+
+Delays 
+
+Stock-and-flow structures 
+
+Buffers 
+
+Numbers 
+
+
+See a detailed version of this list here:
+
+https://radpride.wixsite.com/start-posting/post/notes-systems-thinking-is-the-solution-to-the-worlds-problems-here-are-the-notes 
+
+
+
+Format Category 2
+
+
+This is the information you need to learn in order to effectively solve the issue. There are 4 lists.
+
+
+1. Vocabulary List
+
+These are words someone will need to understand in order to solve this issue. It's organized by:
+
+Term:
+
+Definition:
+
+Metaphor:
+
+Real-Life Example:
+
+
+2. Concepts List
+
+These are the concepts a person needs to understand in order to solve this issue. It's organized by:
+
+Name of concept:
+
+Source that explains concept:
+
+
+3. Prioritized Sources
+
+These are the most important sources of all information out on the list.
+
+
+4. Additional Sources.
+
+This is an additional list of quality sources about the topic.
+
+
+What are sources?
+
+Sources provide high-quality information on an issue from an academic or personal perspective. They include:
+
+
+research papers
+
+long-form articles
+
+books
+
+podcasts
+
+documentaries
+
+websites
+
+online classes
+
+films, theatrical productions, and alternative media
+
+
+
+Format Category 3
+
+
+This is a list of what individuals can do to help solve this issue without needing to learn about it or do extensive research. The list is organized by level of commitment and can have an additional customized list by profession. Items in each category are prioritized by most effective impact. The solutions are also organized by type of impact- short term, long term, harm reduction, preventative, etc.
+
+
+Individual & Education Campaigns:
+
+This includes lifestyle changes and singular efforts that can be made to help solve this issue. This is information that would be helpful for everyone to know. 
+
+
+Organization: These are organization-level efforts.
+
+
+Aspiring Organizer or Entrepreneur:  
+
+This is for someone who wants to start an organization or organization effort on this issue. These are ideas for programs that involve groups of people.
+
+
+Established Organization, Directly Related:
+
+This is for someone who has already created an organization for this issue.
+
+
+Established Organization, Unrelated:
+
+This is for someone who is part of an organization in an unrelated field and would like to help.
+
+
+Government: This section is based on the US. This is a list of legislation that government officials can implement or that individual people can advocate for.
+
+Government Official, Local.
+
+Government Official, State.
+
+Government Official, Federal.
+
+
+
+Format Category 4
+
+
+Solution Types:
+
+
+Preventative.
+
+The goal of the solution is to prevent something from becoming an issue in the first place.
+
+
+Harm reduction.
+
+The goal of the solution is to reduce the amount of damage created, for situations where there is no perfect solution or where all-or-nothing thinking creates more damage.
+
+
+Short Term.
+
+The solution addresses a problem for a short period of time. This helps when an issue is too big to address immediately.
+
+
+Long Term.
+
+The solution will solve the problem in the future.
+
+
+Improvement.
+
+Solutions that are designed to solve a problem within a system or structure that already exists versus 
+
+
+Replacement. 
+
+Solutions that are designed to solve a problem by replacing a system. 
+
+
+Motivational.
+
+Sludge versus nudge/fuel versus friction
+
+https://hiddenbrain.org/podcast/work-2-0-the-obstacles-you-dont-see/  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
