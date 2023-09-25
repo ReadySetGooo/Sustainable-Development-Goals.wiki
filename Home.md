@@ -1548,7 +1548,7 @@ By 2020, enhance capacity-building support to developing countries, including fo
 
 By 2030, build on existing initiatives to develop measurements of progress on sustainable development that complement gross domestic product, and support statistical capacity-building in developing countries
 
-# Formatting 
+# FORMATTING
 
 Format Category 1 is currently prioritized. 
 
