@@ -73,9 +73,7 @@ Solution-Oriented.
 
 Focus is on what works, what could work instead, and frames of mind for things to work differently.
 
-#DEMANDS AND ALLYSHIP
-
-DEMANDS
+_**DEMANDS**_
 
 We want everyone's basic needs met; safe and accessibile shelter, food, water, healthcare, bathrooms, mental wellbeing and income for all.
 
@@ -93,7 +91,7 @@ We want the global south to succeed and be free from imperialism and colonialism
 
 We want unity and collaboration to achieve these goals; and for them to be achieved through organization and legislation. 
 
-ALLYSHIP 
+_**ALLYSHIP**_
 
 Human Rights Ally 
 
