@@ -73,6 +73,62 @@ Solution-Oriented.
 
 Focus is on what works, what could work instead, and frames of mind for things to work differently.
 
+#DEMANDS AND ALLYSHIP
+
+DEMANDS
+
+We want everyone's basic needs met; safe and accessibile shelter, food, water, healthcare, bathrooms, mental wellbeing and income for all.
+
+We want to promote social justice and intersectionality, equity, equality, and an end to discrimination, including systemic, for all people. 
+
+We want to end industrial complexes and capitalistic exploitation, slavery, and waste of resources. We want workers rights, equitable wealth, and expansion of scientific advancement.
+
+We want systemic change and quality and accessible education for people of all ages, communities that are safe, city planning that is intentional, accessible public transportation, third spaces and green spaces. 
+
+We want to end pollution, protect the climate, habitats and creatures above and below water, and build our societies to be in harmony with our environment. 
+
+We want to end violence and abuse, have healthy justice, accountability and prevention; we want governance that is representative and free access to information. 
+
+We want the global south to succeed and be free from imperialism and colonialism. 
+
+We want unity and collaboration to achieve these goals; and for them to be achieved through organization and legislation. 
+
+ALLYSHIP 
+
+Human Rights Ally 
+
+https://www.un.org/en/about-us/universal-declaration-of-human-rights 
+
+1.1 Universal Basic Income 
+1.3 End Social Service Requirements
+2.1 Guaranteed Meals
+3.3 Covid Conscious Society 
+3.8 Universal Healthcare 
+4.2 Universal Child Care 
+4.3 Cancel Student Debt (free college?)
+5.3 End Child Marriage 
+5.6 Abortion Rights 
+      Sexual Health Education 
+8.5 Living wage for all
+8.7 End Wage Slavery 
+      End Child Labor 
+8.8 Guaranteed Unions
+9.1 Systems Thinking for Systemic Change 
+10.2 End Segregation 
+       Affirmative action (multiple goals) 
+10.7 End Deportation 
+11.1 Affordable Housing for All 
+11.2 Public Transportation 
+11.3 Humane City Planning 
+11.7 Third Spaces 
+13.2 Climate Action 
+16.1 End Social Murder 
+        Ban Abuse 
+16.6 _______(Healthy?) Accountability 
+16.7 No Taxation without Representation 
+16.9 Documentation for All
+
+
 
 # FOLDER MENU
 
