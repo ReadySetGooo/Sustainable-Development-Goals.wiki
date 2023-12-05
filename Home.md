@@ -1,6 +1,6 @@
 # Welcome to Sus.Dev., the Sustianable-Development-Goals wiki! 
 
-If you would like to be added as a collaborator, please fill out this form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
+If you would like to be added as a collaborator so you can edit this wiki, please fill out this form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
 
 # ABOUT
 
