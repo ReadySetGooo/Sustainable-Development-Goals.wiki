@@ -129,25 +129,17 @@ https://www.un.org/en/about-us/universal-declaration-of-human-rights
 
 # FOLDER MENU
 
+On the side bar you will see all the pages. Titles are specific to the goal- for example, if 3._ is titled "Legislation" that means it is legislation for goal three, not for all the goals. If a page does not have a title, that means no one has added substantial information for any country to that goal yet. 
 
-Rules
+Some goal pages have letters or parentheses. Ignore this, it just means that doing it the normal way would have placed the pages out of order. 
 
-Rules for the folder. 
-
-
-Index
-
-This has a complete list of all sustainable development goals and sub goals with keywords and a list of terms and vocabulary related to the UN you might frequently encounter, no definitions. 
+Index: This has a complete list of all sustainable development goals and sub goals with keywords and a list of terms and vocabulary related to the UN you might frequently encounter, no definitions. 
 
 
-Solution Information Category 
-
-This has examples for ways solutions could be formatted. Right now, Category 1, Systems Thinking, is being prioritized due to its structure designed specifically for systemic change. 
+Solution Information Category: This has examples for ways solutions could be formatted. Right now, Category 1, Systems Thinking, is being prioritized due to its structure designed specifically for systemic change. 
 
 
-Strategy for this group
-
-These are long term strategies and goals the group could work on.
+Strategy for this group: These are long term strategies and goals the group could work on.
 
 
 # RULES
