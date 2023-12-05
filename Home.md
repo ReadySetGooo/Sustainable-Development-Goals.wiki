@@ -1,7 +1,6 @@
 # Welcome to Sus.Dev., the Sustianable-Development-Goals wiki! 
 
-It's going to be a while before I edit all the good info in- if you'd like to check out the original project, click on this link!
-https://drive.google.com/drive/u/1/folders/1xn5g7EObUeLrZwdwxQR8boAVGRxdXvUG 
+If you would like to be added as a collaborator, please fill out this form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
 
 # ABOUT
 
@@ -179,6 +178,10 @@ Dylan Clockwork 
 
 https://clockworkworkshop.blogspot.com/p/list-of-resources-websites-and-blogs-i.html 
 
+
+This project is in it's second version. Here is a link to the original project! https://drive.google.com/drive/u/1/folders/1xn5g7EObUeLrZwdwxQR8boAVGRxdXvUG 
+View in one document here:
+https://docs.google.com/document/d/13Hz24Pdih6UjBCUvqU4UMxEdH1tzIRbKqEq5pl6lmvg/edit
 
 
 Site Map
