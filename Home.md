@@ -2132,15 +2132,10 @@ Gamify solutions to motivate citizen participation. See gamification ideas below
 Collect all resources, and create a resource list that is easy to navigate, using the effective resource list criteria. https://radpride.wixsite.com/start-posting/post/effective-resource-list-criteria 
 
 
-
-
-
 Paradigm:
 
 
 Overall, look at this like a puzzle, there's probably already somebody who developed a solution and it's a matter of putting the pieces together.
-
- 
 
 
 Gamification! 
@@ -2176,6 +2171,10 @@ If people experience do-gooder derogation or antisocial punishment, they will ge
 As a minimum viable product, there could be a Habitica group. (The website was down last time I checked, unsure if it’s a recurring issue.) (Update: It is a recurring issue and users are leaving the platform. Could not find a comparable alternative that has both gamification and public groups.)
 
 
+AI Tools
+
+Another option is creating an AI chat bot that can provide information on the sustainable development goals. Right now, Chat GPT and other programs are politically "neutral" (not really) and being trained to become more conservative. The goal for this chat would be to provide political information and solutions other chats would be less likely to provide. Here's a potential resource to make this possible: 
+https://www.youtube.com/watch?v=fflkFtIwQXo 
 
 
 
