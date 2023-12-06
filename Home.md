@@ -135,12 +135,11 @@ Some goal pages have letters or parentheses. Ignore this, it just means that doi
 
 Index: This has a complete list of all sustainable development goals and sub goals with keywords and a list of terms and vocabulary related to the UN you might frequently encounter, no definitions. 
 
-
 Solution Information Category: This has examples for ways solutions could be formatted. Right now, Category 1, Systems Thinking, is being prioritized due to its structure designed specifically for systemic change. 
-
 
 Strategy for this group: These are long term strategies and goals the group could work on.
 
+Right now, you are in the Wiki section. The Issues section is a to-do list of things to work on in the wiki.
 
 # RULES
 ... and guidelines. 
