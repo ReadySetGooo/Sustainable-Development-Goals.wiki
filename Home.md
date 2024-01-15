@@ -106,23 +106,19 @@ https://www.un.org/en/about-us/universal-declaration-of-human-rights
 * 4.2 Universal Child Care 
 * 4.3 Free Higher Education
 * 5.3 End Child Marriage 
-* 5.6 Abortion Rights 
-*       Sexual Health Education 
+* 5.6 Abortion Rights, Sexual Health Education 
 * 8.5 Living wage for all
-* 8.7 End Wage Slavery 
-*       End Child Labor 
+* 8.7 End Wage Slavery, End Child Labor 
 * 8.8 Guaranteed Unions
 * 9.1 Systems Thinking for Systemic Change 
-* 10.2 End Segregation 
-*        Affirmative action (multiple goals) 
+* 10.2 End Segregation, Affirmative action (multiple goals) 
 * 10.7 End Deportation 
 * 11.1 Affordable Housing for All 
 * 11.2 Public Transportation 
 * 11.3 Humane City Planning 
 * 11.7 Third Spaces 
 * 13.2 Climate Action 
-* 16.1 End Social Murder 
-*         Ban Abuse 
+* 16.1 End Social Murder, Ban Abuse 
 * 16.6 _______(Healthy?) Accountability 
 * 16.7 No Taxation without Representation 
 * 16.9 Documentation for All
