@@ -6,6 +6,8 @@ If you want to do tangible work on this list, particularly activist work, the fi
 
 The resources in this project have not been fact-checked. If you notice something incorrect, please fill out the form above. 
 
+If you are viewing this on your phone, click "jump to bottom" to see the table of contents. 
+
 # ABOUT
 
 
