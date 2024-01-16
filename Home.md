@@ -1,4 +1,4 @@
-# Welcome to the Sustianable-Development-Goals wiki! 
+# Welcome to the Sustianable-Development-Goals wiki, SDG Wiki! 
 
 If you would like to add a resource or be added as a collaborator so you can edit this wiki, please fill out this form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
 
