@@ -1,10 +1,10 @@
 # Welcome to the Sustianable-Development-Goals wiki! 
 
-(Formerly Sus.Dev before I realized it's a terrible name, if you find the Sus.Dev. Name written somewhere please let me know)
-
 If you would like to add a resource or be added as a collaborator so you can edit this wiki, please fill out this form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
 
 **NOTICE:** If you want to do tangible work on this list, particularly activist work, the first page you should check out is 17.17, Partnerships for the goals. 
+
+The resources in this project have not been fact-checked. If you notice something incorrect, please fill out the form above. 
 
 # ABOUT
 
@@ -24,6 +24,7 @@ Add solutions to goals on the documents. If there are any goals missing, please 
 
 These solutions are hypothetical. This is a rough draft- add whatever you think could help even if you are not sure- whether it is helpful will be determined later. 
 
+(This project was formerly called Sus.Dev before I realized it's a terrible name, if you find the Sus.Dev. Name written somewhere please let me know)
 
 # PURPOSE
 
