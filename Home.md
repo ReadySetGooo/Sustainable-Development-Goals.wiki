@@ -4,6 +4,8 @@
 
 If you would like to add a resource or be added as a collaborator so you can edit this wiki, please fill out this form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
 
+**NOTICE:** If you want to do tangible work on this list, particularly activist work, the first page you should check out is 17.17, Partnerships for the goals. 
+
 # ABOUT
 
 
