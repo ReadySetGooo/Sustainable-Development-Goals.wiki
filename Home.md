@@ -1,6 +1,6 @@
 # Welcome to the Sustianable-Development-Goals wiki, SDG Wiki! 
 
-If you would like to add a resource or be added as a collaborator so you can edit this wiki, please fill out this form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
+If you would like to add a resource or be added as a collaborator so you can edit this wiki, please fill out this form,or start a discussion on the discusion page: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
 
 If you want to do tangible work on this list, particularly activist work, the first page you should check out is 17.17, Partnerships for the goals. There it describes safety. 
 
