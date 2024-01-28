@@ -153,7 +153,7 @@ Human rights come first.
 
 This is a solution-oritented project. 
 
-# INDEX
+# Site Map
 
 Contributors 
 
