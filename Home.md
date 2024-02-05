@@ -1,6 +1,6 @@
 # Welcome to the Sustianable-Development-Goals wiki, SDG Wiki! 
 
-**For phone viewing, click "jump to bottom" in green above to see the table of contents that has all the SDG goals.**
+**For phone viewing, click "jump to bottom" in the right corner to see the table of contents that has all the SDG goals.**
 
 Welcome! There's a lot of information on this site so I'll put the most important announcements here: 
 
