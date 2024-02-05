@@ -1,12 +1,25 @@
 # Welcome to the Sustianable-Development-Goals wiki, SDG Wiki! 
 
-If you would like to add a resource or be added as a collaborator so you can edit this wiki, please fill out this form,or start a discussion on the discusion page: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
+**For phone viewing, click "jump to bottom" in green above to see the table of contents that has all the SDG goals.**
 
-If you want to do tangible work on this list, particularly activist work, the first page you should check out is 17.17, Partnerships for the goals. There it describes safety. 
+Welcome! There's a lot of information on this site so I'll put the most important announcements here: 
 
-The resources in this project have not been fact-checked. If you notice something incorrect, please fill out the form above. 
+If you want to do tangible work on this list to advance the sustainable development goals, particularly activist work, the first page you should check out is 17.17, Partnerships for the goals. There it describes ways to stay safe while you do important work! 
 
-If you are viewing this on your phone, click "jump to bottom" to see the table of contents. 
+This wiki is **collaborative**. Contributions are made by volunteers and everyday people, like you! 
+This also means the resources in this project have not been fact-checked. If you notice something incorrect, let us know! 
+
+There's multiple ways you can add information to this wiki. Choose whichever method feels most accessible for you: 
+
+1. Start a discussion on the discussion page. 
+
+2. You can also make a comment in the discussion post labeled "Add Resources!"
+
+3. Start an issue on the Issue page. 
+
+4. Fill out the question at the bottom of this google form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
+
+5. If you have a ton of resources or want to help format existing resources and would like to edit the wiki directly, you can fill out the Google form to become a collaborator! https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
 
 # ABOUT
 
