@@ -288,9 +288,9 @@ SITE MAP
 
 16.5 Corruption 
 
-16.6 Government Reform 
+16.6 Government Reform (changing the system)
 
-16.7 Representation in Government
+16.7 Representation in Government (using the system) 
 
 16.9 Documentation(legal)
 
