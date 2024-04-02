@@ -116,31 +116,59 @@ Human Rights Ally
 
 https://www.un.org/en/about-us/universal-declaration-of-human-rights 
 
-* 1.1 Universal Basic Income 
-* 1.3 End Social Service Requirements
-* 2.1 Guaranteed Meals
-* 3.3 Covid Conscious Society 
-* 3.8 Universal Healthcare 
-* 4.2 Universal Child Care 
-* 4.3 Free Higher Education
-* 5.3 End Child Marriage 
-* 5.6 Abortion Rights, Sexual Health Education 
-* 8.5 Living wage for all
-* 8.7 End Wage Slavery, End Child Labor 
-* 8.8 Guaranteed Unions
-* 9.1 Systems Thinking for Systemic Change 
-* 10.2 End Segregation, Affirmative action (multiple goals) 
-* 10.7 End Deportation 
-* 11.1 Affordable Housing for All 
-* 11.2 Public Transportation 
-* 11.3 Humane City Planning 
-* 11.7 Third Spaces 
-* 13.2 Climate Action 
-* 16.1 End Social Murder, Ban Abuse 
-* 16.6 _______(Healthy?) Accountability 
-* 16.7 No Taxation without Representation 
-* 16.9 Documentation for All
-
+• 1.1 Universal Basic Income
+• 1.3 Social Services for all
+• 1.5 Disaster Preparedness for all
+• 2.1 Guaranteed Meals
+• 3.1 End Maternal Mortality 
+• 3.5 Prevent Trauma 
+• 3.3 Covid Conscious Society
+• 3.6 End Traffic Deaths: Vision Zero 
+• 3.8 Universal Healthcare
+• 4.2 Universal Child Care
+• 4.3 Free Higher Education
+• 4.6 End Illiteracy 
+• 5. Womens rights 
+• 5.2 End violence against women
+• 5.3 End Child Marriage
+• 5.4 Domestic work is work 
+• 5.6 Reproductive Rights for all
+• 6.1 Universal water rights 
+• 6.2 bathrooms for all 
+• 6.3 End water pollution 
+• 6.4 Water efficiency everywhere
+• 7.1 Universal energy access
+• 7.2 renewable energy everywhere
+• 8.3 Right to full potential 
+• 8.5 Living wage for all
+• 8.7 End Wage Slavery, End Child Labor
+• 8.8 Guaranteed Unions
+• 9.1 Systems Thinking for Systemic Change
+• 9.2 End industrial complexes
+• 9.5 Fund STEM 
+• 9.c Internet for all
+• 10.2 End Segregation, Affirmative action (multiple goals)
+• 10.3 Systemic Equity and Equality Now
+• 10.7 End Deportation
+• 11.1 Affordable Housing for All
+• 11.2 Public Transportation for all
+• 11.3 Guaranteed Housing, Humane City Planning
+• 11.6 Solar punk everywhere 
+• 11.7 Right to Third Spaces
+• 12.3 End food waste 
+• 12.4 End chemical pollution 
+• 15.2 Protect Forests 
+• 13.2 Climate Action
+• 16.1 End Social Murder, End Abuse, World Peace 
+• 16.2 End Child abuse 
+• 16.3 Justice for all 
+• 16.5 End corruption 
+• 16.6 Accountability for all
+• 16.7 No Taxation without Representation
+• 16.10 Internet Privacy for all. Free Speech. Press Freedom. 
+• 16.9 Documentation for All
+• 16.a End fascism 
+• 17.9 End Colonization 
 
 
 # FOLDER MENU
