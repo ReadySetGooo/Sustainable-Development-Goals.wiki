@@ -649,6 +649,10 @@ Long Term Plan:
 
 Financial Plan: 
 
+* Merch. It wont just be the logo, it will be items that themselves can help contrinute, ex. Informational stickers. Use Redbubble. This is an example. The purpose of this shop actuallyfits under a sustainable development goal, although Id want to make another shop.: https://www.redbubble.com/people/Benjamin-genZ/shop?asc=u 
+* Ads from sustainable companies. Consider a system such as showing ads after X amount of uses of the AI chat. 
+* Exclusive content. 
+* Game ad-ons. Character accessories, reddit-style awards, exclusive game quests, aesthetic add-ons 
 
 
 Paradigm:
