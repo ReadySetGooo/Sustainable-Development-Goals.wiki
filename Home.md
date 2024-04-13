@@ -624,8 +624,8 @@ Official Website Checklist: 
 
 Advertising Plan:
 
-
 * Advertise in niche groups on social media sites. 
+* Create a Twitch co-working group. Co-working automated stream was filmed, now needs to be scheduled. 
 
 Tiktok: 
 
