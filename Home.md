@@ -700,7 +700,10 @@ AI Tools
 Another option is creating an AI chat bot that can provide information on the sustainable development goals. Right now, Chat GPT and other programs are politically "neutral" (not really) and being trained to become more conservative. The goal for this chat would be to provide political information and solutions other chats would be less likely to provide. Here's a potential resource to make this possible: 
 https://www.youtube.com/watch?v=fflkFtIwQXo 
 
-
+Some other options include: 
+Smart coder 
+Mottle
+Insert Chat 
 
 
 
