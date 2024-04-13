@@ -608,34 +608,47 @@ concepts.
 
 # STRATEGY FOR THIS GROUP
 
-Short-Term Checklist: 
+Official Website Checklist: 
 
 
-Make it pretty; adjust the words an spacing of copy and pasted material 
+* Make it pretty; adjust the words an spacing of copy and pasted material 
 
-As you go, add action items you know a lot about
+* As you go, add action items you know a lot about
 
-Go through the source outlets, find solutions to add, write short summaries of them and add to the goals
+* Go through the source outlets, find solutions to add, write short summaries of them and add to the goals
 
-Fact-check everything
+* Fact-check everything
 
-Correctly organize information so people who are seeing info for the first time know exactly what to do to help, and organize information by how accessible it is. 
-
-
-Long-Term Plan:
+* Correctly organize information so people who are seeing info for the first time know exactly what to do to help, and organize information by how accessible it is. 
 
 
-Advertise on social media 
+Advertising Plan:
 
-Invite experts and organizations 
 
-Personalize goal information per area. 
+* Advertise in niche groups on social media sites. 
 
-Add to the site map, and link relevant goals and solutions to each other
+Tiktok: 
 
-Gamify solutions to motivate citizen participation. See gamification ideas below.
+* no showering for 100 days to raise awareness, personal challenge
+* generic "about this site" ads have been done
+* educational duets: noting which goals correspond to topics of the original creator's conversation (do more)
+* reposting resources from the site (do more) 
+* MUST COMPLETE SOON: Make an advertisement song.
 
-Collect all resources, and create a resource list that is easy to navigate, using the effective resource list criteria. https://radpride.wixsite.com/start-posting/post/effective-resource-list-criteria 
+Long Term Plan: 
+
+* Invite experts and organizations. 
+
+* Personalize goal information per area. 
+
+* Add to the site map, and link relevant goals and solutions to each other
+
+* Gamify solutions to motivate citizen participation. See gamification ideas below.
+
+* Collect all resources, and create a resource list that is easy to navigate, using the effective resource list criteria. https://radpride.wixsite.com/start-posting/post/effective-resource-list-criteria 
+
+Financial Plan: 
+
 
 
 Paradigm:
