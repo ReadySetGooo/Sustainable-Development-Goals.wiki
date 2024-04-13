@@ -639,7 +639,8 @@ Long Term Plan:
 
 * Invite experts and organizations. 
 
-* Personalize goal information per area. 
+* Personalize goal information per area. Add information based on most populated countries, countries with the most press Freedom, and countries where people feel like lack of information is a barrier to improving the world. See specifics here: 
+https://github.com/ReadySetGooo/Sustainable-Development-Goals/discussions/15
 
 * Add to the site map, and link relevant goals and solutions to each other
 
