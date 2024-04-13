@@ -664,6 +664,7 @@ Overall, look at this like a puzzle, there's probably already somebody who devel
 
 Gamification! 
 
+Check out some no-code game sites to start. Right now there's no complex game AI sites. 
 
 The revolution must be irresistible! A great way to get these goals met would be with a video game. Here’s the plan:
 
