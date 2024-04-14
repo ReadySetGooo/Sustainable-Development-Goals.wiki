@@ -654,6 +654,7 @@ Financial Plan:
 * Ads from sustainable companies. Consider a system such as showing ads after X amount of uses of the AI chat. 
 * Exclusive content. 
 * Game ad-ons. Character accessories, reddit-style awards, exclusive game quests, aesthetic add-ons 
+* apply for grants
 
 
 Paradigm:
