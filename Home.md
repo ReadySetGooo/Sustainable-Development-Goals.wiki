@@ -7,7 +7,7 @@ Welcome! There's a lot of information on this site so I'll put the most importan
 If you want to do tangible work on this list to advance the sustainable development goals, particularly activist work, the first page you should check out is [17.17 Partnerships for the Goals](https://github.com/ReadySetGooo/Sustainable-Development-Goals/wiki/z-17.17-Organizing). There it describes ways to stay safe while you do important work! 
 
 This wiki is **collaborative**. Contributions are made by volunteers and everyday people, like you! 
-This also means the resources in this project have not been fact-checked. If you notice something incorrect, let us know! 
+This also means the RESOURCES IN THIS PROJECT HAVE NOT BEEN FACT CHECKED. If you notice something incorrect, let us know! 
 
 There's multiple ways you can add information to this wiki. Choose whichever method feels most accessible for you: 
 
