@@ -403,29 +403,29 @@ https://thesystemsthinker.com/category/pocket-guides/ 
 This is a description of solutions, in order of importance and impact: 
 
 
-Transcending Paradigms (Meditative Enlightenment)
+* Transcending Paradigms (Meditative Enlightenment)
 
-Paradigms (Cultural Beliefs)
+* Paradigms (Cultural Beliefs)
 
-Goals (Purpose)
+* Goals (Purpose)
 
-Self organization (Communism)
+* Self organization (Communism)
 
-Rules (Laws)
+* Rules (Laws)
 
-Information Flows (Education & Awareness)
+* Information Flows (Education & Awareness)
 
-Reinforcing feedback loops (Rapid Progress)
+* Reinforcing feedback loops (Rapid Progress)
 
-Balancing feedback loops (Maintenance) 
+* Balancing feedback loops (Maintenance) 
 
-Delays (how fast things change)
+* Delays (how fast things change)
 
-Stock-and-flow structures (Infrastructure: Physical systems like buildings or websites)
+* Stock-and-flow structures (Infrastructure: Physical systems like buildings or websites)
 
-Buffers (stockpile, back-up)
+* Buffers (stockpile, back-up)
 
-Numbers (standards, ex. wages, taxes)
+* Numbers (standards, ex. wages, taxes)
 
 
 
