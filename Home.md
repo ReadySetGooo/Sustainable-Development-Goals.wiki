@@ -201,10 +201,6 @@ Contributors 
 
 Amelia, from Starship gender. https://starshipgender.com/about-starship-gender/index.html 
 
-Jesenia, from NeuroSpicy Networking 
-
-https://docs.google.com/document/d/1r_uEz66R8xGl3bddbrt_Bfc75KR8hY66RedjMAFFTu4/edit 
-
 Hilary Argo 
 
 https://hilaryagro.com/resources/ 
