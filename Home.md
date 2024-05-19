@@ -196,19 +196,7 @@ This is a solution-oritented project.
 
 # SITE MAP
 
-Contributors 
-
-
-Amelia, from Starship gender. https://starshipgender.com/about-starship-gender/index.html 
-
-Hilary Argo 
-
-https://hilaryagro.com/resources/ 
-
-Dylan Clockwork 
-
-https://clockworkworkshop.blogspot.com/p/list-of-resources-websites-and-blogs-i.html 
-
+If anyone has advice on how to site sources that would be greatly appreciated. 
 
 This project is in it's second version. Here is a link to the original project! https://drive.google.com/drive/u/1/folders/1xn5g7EObUeLrZwdwxQR8boAVGRxdXvUG 
 View in one document here:
