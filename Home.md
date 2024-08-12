@@ -7,7 +7,7 @@ Welcome! There's a lot of information on this site so I'll put the most importan
 If you want to do tangible work on this list to advance the sustainable development goals, particularly activist work, the first page you should check out is [17.17 Partnerships for the Goals](https://github.com/ReadySetGooo/Sustainable-Development-Goals/wiki/z-17.17-Organizing). There it describes ways to stay safe while you do important work! 
 
 AUGUST 11TH UPDATE
-
+(I'm still editing the update sorry it looks weird) 
 Lately there has been an issue where, when clicking on links, the link opens with ___ at the end of the address. This will give you a 404 error. For the link to work, just delete the ___ at the end. 
 
 If a link is outdated, you might still get a 404 error. You might still find the information you're looking for by going to the website's homepage. 
