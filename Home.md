@@ -704,7 +704,7 @@ Mottle
 Insert Chat 
 
 
-HOW I MADE THIS SITE
+# HOW I MADE THIS SITE
 
 Since I'm not working on this site as often anymore, I wanted to share with others how I found this information, so you can as well!
 
