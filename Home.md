@@ -706,11 +706,15 @@ Insert Chat
 
 HOW I MADE THIS SITE
 
-Since I'm not working on this site as often anymore, I wanted to share with others how I found this information, so you can as well. 
+Since I'm not working on this site as often anymore, I wanted to share with others how I found this information, so you can as well!
 
-
-
-
+1. In-person at local non-profit meetings. People in these meetings helped me build my knowledge base, identity what to look for and what to avoid- I actively participated, asked lots of questions, and asked to have 1:1 meetings with people. 
+2. AI bots. I asked questions to AI bots. Note that, since the time I started gathering this information, AI bots have been programmed to provide more conservative answers- either promoting policies that are discriminatory or support harmful practices. AI bots can be used as starting points for research, or to fill in on information you already know and can decifer what's wrong and right, but it should not be used as a singular source. Here are some prompts I used:
+3. Tiktok. Tiktok is being banned soon. Tiktok has broken massive barriers of historic and unprecedented proportion in ending propaganda & censorship, promoting leftist messaging, and accessibility. Unfortunately, it also has its own issues with fake news, fear mongering, doom scrolling algorithms, and infinite scrolling addictions. I mainly found information in videos from creators I follow. At one point I intentionally tried to follow as many quality leftist creators as I could, then gathered resources they shared in the link in their bio, which were mostly linktrees. This strategy is something you could probably do for other social media sites as well. 
+4. Discord
+I wrote a list of Sustainable Development topics I cared about, then searched the topics in the disboard (with a b) server listing site. I also joined discord servers that were advertised on tiktok. Once I joined a server, I searched for partnership channels that listed servers and joined those as well. The main way I found educational resources was in resource list channels. 
+5. Search engine. There were times that if I was looking for resources, I'd just search on a search engine. This strategy has massive drawbacks, due to the fact that despite my continuous efforts to have a leftist algorithm, I am continuously provided search results from conservative sources. The best I've gotten from search results are wikis, archival libraries, and organizations- stay the heck away from opinion pieces! 
+5. Other directories. Throughout this process, I discovered other resource lists and directories. 
 
 
 
