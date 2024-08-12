@@ -6,8 +6,18 @@ Welcome! There's a lot of information on this site so I'll put the most importan
 
 If you want to do tangible work on this list to advance the sustainable development goals, particularly activist work, the first page you should check out is [17.17 Partnerships for the Goals](https://github.com/ReadySetGooo/Sustainable-Development-Goals/wiki/z-17.17-Organizing). There it describes ways to stay safe while you do important work! 
 
+AUGUST 11TH UPDATE
+
+Lately there has been an issue where, when clicking on links, the link opens with ___ at the end of the address. This will give you a 404 error. For the link to work, just delete the ___ at the end. 
+
+If a link is outdated, you might still get a 404 error. You might still find the information you're looking for by going to the website's homepage. 
+
+I've personally had a difficult time searching for information in the format this wiki is in- to solve this, I added all the pages, including unorganized information in the 'issues tab'to this Google doc, which makes it easy to use the "Control F" find-in-page search tool to find what you're looking for.
+
+Due to personal reasons, I am not working on this project as often as I did before. 
+
 This wiki is **collaborative**. Contributions are made by volunteers and everyday people, like you! 
-This also means the RESOURCES IN THIS PROJECT HAVE NOT BEEN FACT CHECKED. If you notice something incorrect, let us know! 
+This also means the RESOURCES, AS WELL AS ORGANIZATIONS IN THIS PROJECT HAVE NOT BEEN FACT CHECKED OR ASSESSED FOR PROBLEMATIC BEHAVIOR. If you notice something incorrect, let us know! 
 
 There's multiple ways you can add information to this wiki. Choose whichever method feels most accessible for you: 
 
@@ -17,9 +27,7 @@ There's multiple ways you can add information to this wiki. Choose whichever met
 
 3. Start an issue on the Issue page. 
 
-4. Fill out the question at the bottom of this google form: https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
-
-5. If you have a ton of resources or want to help format existing resources and would like to edit the wiki directly, you can fill out the Google form to become a collaborator! https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
+4. If you have a ton of resources or want to help format existing resources and would like to edit the wiki directly, you can fill out the Google form to become a collaborator! https://docs.google.com/forms/d/e/1FAIpQLSeo7GpR5hIbqhiWfOOjfWouottZC8NzP8TmIor8yjdRzm85kw/viewform?usp=sf_link 
 
 # ABOUT
 
