@@ -16,6 +16,7 @@ If a link is outdated, you might still get a 404 error. You might still find the
 I've personally had a difficult time searching for information in the format this wiki is in- to solve this, I added all the pages, including unorganized information in the 'issues tab'to this Google doc, which makes it easy to use the "Control F" find-in-page search tool to find what you're looking for.
 
 I realized people were feeling overwhelmed with the amount of information on this site; so I made two documents that summarize all of it- one for the public, linked below, and one for people interested in social justice, which you can see in the 17.17 Organizing page. 
+https://docs.google.com/document/d/13Fyw1I4D680ICt1500Mc-GZwDNKxsDEemr6zv_-QHjE/mobilebasic
 
 Due to personal reasons, I am not working on this project as often as I did before. If you're excited about this project or would have wanted to volunteer, you can find projects similar to this one in [17. All Goals]  (https://github.com/ReadySetGooo/Sustainable-Development-Goals/wiki/z-17.-All-Goals---Partnerships-for-the-Goals) What's there is not a complete list. There are lots of leftist and anarchist groups that, while they do not associate with the United Nations, do capture the spirit and goals of sustainable development. These are groups you have to be invited to, (it's not secret or special, pretty much anyone can join, its just simple vetting for safety) you can get invites somewhat easily in-person or on social media- the resources on this site serve as a great starting point. 
 
