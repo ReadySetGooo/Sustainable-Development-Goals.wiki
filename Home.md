@@ -693,6 +693,8 @@ As a minimum viable product, there could be a Habitica group. (The website was d
 
 AI Tools
 
+***EDIT: AN AI CHAT BOT WOULD BE A BAD IDEA UNLESS IT WAS DONE OFF-GRID BY THIS SITE, DUE TO THE AMOUNT OF ELECTRICITY AND ENVIRONMENTAL DEPREDATION AI CHAT BOTS CAUSE***
+
 Another option is creating an AI chat bot that can provide information on the sustainable development goals. Right now, Chat GPT and other programs are politically "neutral" (not really) and being trained to become more conservative. The goal for this chat would be to provide political information and solutions other chats would be less likely to provide. Here's a potential resource to make this possible: 
 https://www.youtube.com/watch?v=fflkFtIwQXo 
 
@@ -702,8 +704,9 @@ Mottle
 Insert Chat 
 
 
+HOW I MADE THIS SITE
 
-
+Since I'm not working on this site as often anymore, I wanted to share with others how I found this information, so you can as well. 
 
 
 
