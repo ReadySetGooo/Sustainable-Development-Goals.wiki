@@ -8,8 +8,7 @@ If you want to do tangible work on this list to advance the sustainable developm
 
 AUGUST 11TH UPDATE
 
-(I'm still editing the update sorry it looks weird) 
-Lately there has been an issue where, when clicking on links, the link opens with ___ at the end of the address. This will give you a 404 error. For the link to work, just delete the ___ at the end. 
+Lately there has been an issue where, when clicking on links, the link opens with some extra stuff at the end of the link address, it's something like C%20/, I cant say extactly becausewhen I tested the links the issue wasnt there so idk what it was. If it happens, it will give you a 404 error. For the link to work, just delete that extra thing at the end. 
 
 If a link is outdated, you might still get a 404 error. You might still find the information you're looking for by going to the website's homepage. 
 
