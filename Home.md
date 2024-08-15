@@ -14,6 +14,7 @@ Lately there has been an issue where, when clicking on links, the link opens wit
 If a link is outdated, you might still get a 404 error. You might still find the information you're looking for by going to the website's homepage. 
 
 I've personally had a difficult time searching for information in the format this wiki is in- to solve this, I added all the pages, including unorganized information in the 'issues tab'to this Google doc, which makes it easy to use the "Control F" find-in-page search tool to find what you're looking for.
+https://docs.google.com/document/d/1b-VWJWk5G9uaM_BqmR5_DuT_oyRmEIwc6KljrlUnzBw/edit?usp=drivesdk 
 
 I realized people were feeling overwhelmed with the amount of information on this site; so I made two documents that summarize the most absolutely most important things- one for the public, linked below, and one for people interested in social justice, which you can see in the 17.17 Organizing page. 
 https://docs.google.com/document/d/13Fyw1I4D680ICt1500Mc-GZwDNKxsDEemr6zv_-QHjE/mobilebasic 
