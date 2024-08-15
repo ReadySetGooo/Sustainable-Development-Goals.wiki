@@ -6,21 +6,26 @@ Welcome! There's a lot of information on this site so I'll put the most importan
 
 If you want to do tangible work on this list to advance the sustainable development goals, particularly activist work, the first page you should check out is [17.17 Partnerships for the Goals](https://github.com/ReadySetGooo/Sustainable-Development-Goals/wiki/z-17.17-Organizing). There it describes ways to stay safe while you do important work! 
 
-AUGUST 11TH UPDATE
+**AUGUST 11TH 2024 UPDATE**
 
+LINK ISSUES
 Lately there has been an issue where, when clicking on links, the link opens with some extra stuff at the end of the link address, it's something like C%20/, I can't say exactly because when I tested the links the issue wasn't there so I don't know what it was. If it happens, it will give you a 404 error. For the link to work, just delete that extra thing at the end. 
-
 If a link is outdated, you might still get a 404 error. You might still find the information you're looking for by going to the website's homepage. 
 
-I've personally had a difficult time searching for information in the format this wiki is in- to solve this, I added all the pages, including unorganized information in the 'issues tab'to this Google doc, which makes it easy to use the "Control F" find-in-page search tool to find what you're looking for.
+SEARCH THIS SITE!
+I've personally had a difficult time searching for information in the format this wiki is in- to solve this, I added most of the pages, including unorganized information in the 'issues tab'to this Google doc, which makes it easy to use the "Control F" find-in-page search tool to find what you're looking for.
 https://docs.google.com/document/d/1b-VWJWk5G9uaM_BqmR5_DuT_oyRmEIwc6KljrlUnzBw/edit?usp=drivesdk 
 
+OVERWHELMED?
 I realized people were feeling overwhelmed with the amount of information on this site; so I made two documents that summarize the most absolutely most important things- one for the public, linked below, and one for people interested in social justice, which you can see in the 17.17 Organizing page. 
 https://docs.google.com/document/d/13Fyw1I4D680ICt1500Mc-GZwDNKxsDEemr6zv_-QHjE/mobilebasic 
 
+SIMILAR PROJECTS
 Due to personal reasons, I am not working on this project as often as I did before. If you're excited about this project or would have wanted to volunteer, you can find projects similar to this one in [17. All Goals](https://github.com/ReadySetGooo/Sustainable-Development-Goals/wiki/z-17.-All-Goals---Partnerships-for-the-Goals) 
 
-What's there is not a complete list. There are lots of leftist and anarchist groups that, while they do not associate with the United Nations, do capture the spirit and goals of sustainable development. These are groups you have to be invited to, (it's not secret or special, pretty much anyone can join, its just simple vetting for safety) you can get invites somewhat easily in-person or on social media- the resources on this site serve as a great starting point. 
+What's there is not a complete list. There are lots of leftist and anarchist groups that, while they do not associate with the United Nations, do capture the spirit and goals of sustainable development. These are groups you have to be invited to, (it's not secret or special, pretty much anyone can join, its just simple vetting for safety) you can get invites somewhat easily in-person or on social media. The resources on this site serve as a starting point. 
+
+(End update.) 
 
 This wiki is **collaborative**. Contributions are made by volunteers and everyday people, like you! 
 This also means the RESOURCES, AS WELL AS ORGANIZATIONS IN THIS PROJECT HAVE NOT BEEN FACT CHECKED OR ASSESSED FOR PROBLEMATIC BEHAVIOR. If you notice something incorrect, let us know! 
