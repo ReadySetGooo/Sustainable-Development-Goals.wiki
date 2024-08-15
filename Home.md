@@ -9,6 +9,7 @@ If you want to do tangible work on this list to advance the sustainable developm
 _**AUGUST 11TH 2024 UPDATE**_
 
 LINK ISSUES:
+
 Lately there has been an issue where, when clicking on links, the link opens with some extra stuff at the end of the link address, it's something like C%20/, I can't say exactly because when I tested the links the issue wasn't there so I don't know what it was. If it happens, it will give you a 404 error. For the link to work, just delete that extra thing at the end. 
 If a link is outdated, you might still get a 404 error. You might still find the information you're looking for by going to the website's homepage. 
 
